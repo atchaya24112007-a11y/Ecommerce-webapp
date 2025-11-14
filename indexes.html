@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#login">Login</a></li>
+            <li><a href="#orders">Orders</a></li>
+            <li><a href="#wishlist">Wishlist</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#customer">Customer Care</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to Online Shop</h1>
+        <p>Your favourite shopping destination!</p>
+    </section>
+
+    <!-- Product Section -->
+    <section id="products">
+        <h2>Product Items</h2>
+        <div class="product-box">
+            <p>📱 Smartphone - ₹12,999</p>
+        </div>
+        <div class="product-box">
+            <p>🎧 Headphones - ₹1,999</p>
+        </div>
+        <div class="product-box">
+            <p>⌚ Smartwatch - ₹2,499</p>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register">
+        <h2>User Registration</h2>
+        <form id="registerForm">
+            <input type="text" id="regName" placeholder="Full Name" required>
+            <input type="email" id="regEmail" placeholder="Email" required>
+            <input type="password" id="regPass" placeholder="Password" required minlength="6">
+            <button type="submit">Register</button>
+        </form>
+        <p id="regMessage"></p>
+    </section>
+
+    <!-- Login Form -->
+    <section id="login">
+        <h2>User Login</h2>
+        <form id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Email" required>
+            <input type="password" id="loginPass" placeholder="Password" required minlength="6">
+            <button type="submit">Login</button>
+        </form>
+        <p id="loginMessage"></p>
+    </section>
+
+    <!-- Orders -->
+    <section id="orders">
+        <h2>Your Orders</h2>
+        <ul>
+            <li>Smartphone - Delivered</li>
+            <li>Smartwatch - Out for Delivery</li>
+        </ul>
+    </section>
+
+    <!-- Wishlist -->
+    <section id="wishlist">
+        <h2>Your Wishlist</h2>
+        <ul>
+            <li>Bluetooth Speaker</li>
+            <li>Laptop Bag</li>
+        </ul>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+        <h2>Comments & Reviews</h2>
+        <p>⭐ Good quality products!</p>
+        <p>⭐ Fast delivery</p>
+    </section>
+
+    <!-- Customer Care -->
+    <section id="customer">
+        <h2>Customer Care</h2>
+        <p>Email: support@shop.com</p>
+        <p>Phone: 1800-123-456</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
